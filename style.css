@@ -134,7 +134,87 @@ ul {
 .brand-logo {
   display: inline-flex;
   align-items: center;
+  gap: 0.75rem;
   text-decoration: none;
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+
+.brand-logo:hover {
+  transform: translateY(-1px);
+}
+
+.brand-logo-symbol {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 8px rgba(37, 99, 235, 0.2));
+  transition: transform 0.25s ease;
+}
+
+.brand-logo:hover .brand-logo-symbol {
+  transform: scale(1.06);
+}
+
+.brand-logo-text-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.brand-logo-name {
+  font-size: 1.45rem;
+  font-weight: 850;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif;
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.brand-name-sub {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-left: 1px;
+  font-weight: 900;
+}
+
+body.theme-dark .brand-name-sub {
+  background: linear-gradient(135deg, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand-logo-slogan {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 4px;
+  line-height: 1;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body.theme-dark .brand-logo-slogan {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.footer-brand .brand-logo-symbol {
+  height: 38px;
+}
+
+.footer-brand .brand-logo-name {
+  font-size: 1.35rem;
+}
+
+.footer-brand .brand-logo-slogan {
+  font-size: 0.62rem;
 }
 
 .brand-logo-img {
@@ -2221,6 +2301,25 @@ body.theme-dark .btn-pill-primary {
   .nav-links {
     top: 60px;
     padding: 1rem;
+  }
+
+  .brand-logo {
+    gap: 0.55rem;
+  }
+
+  .brand-logo-symbol {
+    height: 34px;
+  }
+
+  .brand-logo-name {
+    font-size: 1.2rem;
+    letter-spacing: -0.025em;
+  }
+
+  .brand-logo-slogan {
+    font-size: 0.54rem;
+    letter-spacing: 0.1em;
+    margin-top: 3px;
   }
 
   .brand-logo-img {
