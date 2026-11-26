@@ -2309,3 +2309,133 @@ body.theme-dark .btn-pill-primary {
     font-size: 0.82rem;
   }
 }
+
+/* ==========================================================================
+   Graphic & Placeholder Styles (Temporarily replacing photos)
+   ========================================================================== */
+.contact-email-link {
+  color: var(--brand-blue-light, #4f7df9);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.contact-email-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.case-thumb-graphic {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+}
+
+.case-graphic-enterprise {
+  background: radial-gradient(circle at 50% 40%, rgba(47, 91, 224, 0.28) 0%, rgba(7, 11, 26, 0.98) 75%);
+}
+
+.case-graphic-coding {
+  background: radial-gradient(circle at 50% 40%, rgba(6, 182, 212, 0.28) 0%, rgba(7, 11, 26, 0.98) 75%);
+}
+
+.case-graphic-teacher {
+  background: radial-gradient(circle at 50% 40%, rgba(139, 92, 246, 0.28) 0%, rgba(7, 11, 26, 0.98) 75%);
+}
+
+.case-graphic-community {
+  background: radial-gradient(circle at 50% 40%, rgba(79, 70, 229, 0.28) 0%, rgba(7, 11, 26, 0.98) 75%);
+}
+
+.case-graphic-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 0 16px rgba(255, 255, 255, 0.05);
+  transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+.case-slide-card:hover .case-graphic-icon,
+.case-card:hover .case-graphic-icon {
+  transform: scale(1.08) translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.case-graphic-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.instructor-portrait-graphic-card {
+  background: radial-gradient(circle at 50% 35%, rgba(47, 91, 224, 0.22) 0%, rgba(10, 15, 30, 0.98) 75%);
+  display: flex;
+  flex-direction: column;
+}
+
+.instructor-graphic-avatar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.5rem 5.5rem;
+  text-align: center;
+}
+
+.instructor-symbol-ring {
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45), inset 0 0 24px rgba(47, 91, 224, 0.25);
+  transition: transform 0.4s ease;
+}
+
+.instructor-portrait-box:hover .instructor-symbol-ring {
+  transform: scale(1.05);
+}
+
+.instructor-symbol-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
+}
+
+.instructor-graphic-title {
+  margin-top: 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+}
+
+.instructor-graphic-sub {
+  font-size: 0.8rem;
+  color: var(--text-tertiary, #94a3b8);
+  margin-top: 0.25rem;
+}
+
